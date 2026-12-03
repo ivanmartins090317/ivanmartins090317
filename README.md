@@ -128,12 +128,13 @@ I'm a **Software Developer** with a degree in Engineering and a passion for tech
     align="left"
     alt="GitHub Stats"
     height="200"
-    src="https://vercel.app](https://github-stats-extended.vercel.app/api?username=ivanmartins090317&show_icons=true&theme=tokyonight&custom_title=Estat%C3%ADsticas"
+    src="https://github-stats-extended.vercel.app/api?username=ivanmartins090317&show_icons=true&theme=tokyonight&custom_title=Estat%C3%ADsticas"
   />
   <img
     align="left"
     alt="Top Languages"
     height="200"
-    src="https://vercel.app](https://github-stats-extended.vercel.app/api/top-langs/?username=ivanmartins090317&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ivanmartins090317&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
   />
 </p>
+
